@@ -2,8 +2,8 @@
 
 here's a few doc th'a you'll need to make your own Zipling glove:
 
--partlist
--glove assembly
+-partlist  
+-[Assembly](https://github.com/Valsvirtuals/ZipLine/wiki/assembly)
 
 and a few descriptive pictures to help visualize things:
 ![alt text](https://github.com/Valsvirtuals/Zipline/blob/main/description%20glove.PNG?raw=true)
