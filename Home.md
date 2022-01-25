@@ -2,7 +2,7 @@
 
 here's a few doc th'a you'll need to make your own Zipling glove:
 
--partlist  
+-[partlist](https://github.com/Valsvirtuals/ZipLine/wiki/partlist)  
 -[Assembly](https://github.com/Valsvirtuals/ZipLine/wiki/assembly)
 
 and a few descriptive pictures to help visualize things:
