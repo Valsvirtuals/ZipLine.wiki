@@ -9,4 +9,4 @@ and a few descriptive pictures to help visualize things:
 ![alt text](https://github.com/Valsvirtuals/Zipline/blob/main/description%20glove.PNG?raw=true)
 ![alt text](https://github.com/Valsvirtuals/Zipline/blob/main/description%20finger%20tracking%20module.PNG?raw=true)
 
-if you need anymore information, don't hesitate to @ me on discord **Val's#4898**
+if you need anymore information, don't hesitate to @ me on discord **@val.virtual**
